@@ -355,10 +355,10 @@ export class InterpretVisitor extends BaseVisitor {
                         value: "pow"
                     }
                 },
-                left: {
+                base: {
                     tag: this.visit(ctx.primary[0]) as Tag
                 },
-                right: {
+                exponent: {
                     tag: this.visit(ctx.primary[1]) as Tag
                 }
             }
